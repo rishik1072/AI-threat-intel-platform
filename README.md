@@ -164,4 +164,6 @@ Manual smoke test:
 - Basic rate limiting is enabled.
 - Logging enabled via rotating file logs in `logs/app.log`.
 - For production, set a strong `SECRET_KEY`, disable debug, and front with a reverse proxy.
+- we can set
+- 
 
